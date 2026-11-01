@@ -1,3 +1,4 @@
+```
 <center><img width="100%" max width="1500px" src="https://64.media.tumblr.com/07de54f79b4797a50d3d62630311fe7f/c314a6b106be8423-a7/s1280x1920/563b3a38223185e2242d2f5bfe1d1e79a9bd146f.gifv">
 <center><img height="150px" src="https://64.media.tumblr.com/24330f4e4c719c8f4a61bfea7d27d269/b8279918f29e3222-45/s2048x3072/282c35e6f960b63ec0145d81a349fb82a6bb3b45.pnj">
 <img width="45%" height="" align="right" src="https://64.media.tumblr.com/21a65186ae36b889a96739dec3eacab0/8019561655b924a7-33/s1280x1920/40991387bd007f3d3beb1320e752d46a840ef40a.pnj">
@@ -23,3 +24,4 @@
 
 <center> <h1> MY BADGES </h1> <center>
 <center> [ img33%(https://cdn.awc.moe/static/badges/anime/monthlies/2026/07/BcE/Monthly-2026-July-Easy-Animated.png) ](https://anilist.co/forum/thread/90921/comment/3211690)  [ img33%(https://cdn.awc.moe/static/badges/anime/monthlies/2026/08/dpK/Monthly-2026-August-Easy-Animated.png?format=auto) ](https://anilist.co/forum/thread/91719/comment/3227793)  </center>
+```
